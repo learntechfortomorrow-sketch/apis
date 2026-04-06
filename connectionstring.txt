@@ -1,0 +1,1 @@
+postgresql://neondb_owner:npg_3WdjAKt8kryx@ep-lucky-hill-ankydnl6.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require
