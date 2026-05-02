@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converters - Free Online Unit Conversion</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🔄 Unit Converters</h1>
+            <p class="tagline">Free Online Unit Conversion Tool</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#common" class="nav-link active">Common Converters</a></li>
+                <li><a href="#engineering" class="nav-link">Engineering</a></li>
+                <li><a href="#heat" class="nav-link">Heat</a></li>
+                <li><a href="#hydraulics" class="nav-link">Hydraulics</a></li>
+                <li><a href="#light" class="nav-link">Light</a></li>
+                <li><a href="#electricity" class="nav-link">Electricity</a></li>
+                <li><a href="#magnetism" class="nav-link">Magnetism</a></li>
+                <li><a href="#fluids" class="nav-link">Fluids</a></li>
+                <li><a href="#radiation" class="nav-link">Radiation</a></li>
+                <li><a href="#other" class="nav-link">Other</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Common Converters Section -->
+        <section id="common" class="converter-section">
+            <h2>Common Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="length">
+                    <h3>📏 Length</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="length-from-value" value="1" placeholder="Enter value">
+                            <select id="length-from-unit">
+                                <option value="meter">Meter (m)</option>
+                                <option value="kilometer">Kilometer (km)</option>
+                                <option value="centimeter">Centimeter (cm)</option>
+                                <option value="millimeter">Millimeter (mm)</option>
+                                <option value="micrometer">Micrometer (μm)</option>
+                                <option value="nanometer">Nanometer (nm)</option>
+                                <option value="mile">Mile (mi)</option>
+                                <option value="yard">Yard (yd)</option>
+                                <option value="foot">Foot (ft)</option>
+                                <option value="inch">Inch (in)</option>
+                                <option value="nautical-mile">Nautical Mile</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="length-to-value" readonly>
+                            <select id="length-to-unit">
+                                <option value="meter">Meter (m)</option>
+                                <option value="kilometer">Kilometer (km)</option>
+                                <option value="centimeter">Centimeter (cm)</option>
+                                <option value="millimeter">Millimeter (mm)</option>
+                                <option value="micrometer">Micrometer (μm)</option>
+                                <option value="nanometer">Nanometer (nm)</option>
+                                <option value="mile">Mile (mi)</option>
+                                <option value="yard">Yard (yd)</option>
+                                <option value="foot">Foot (ft)</option>
+                                <option value="inch">Inch (in)</option>
+                                <option value="nautical-mile">Nautical Mile</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="weight">
+                    <h3>⚖️ Weight/Mass</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="weight-from-value" value="1" placeholder="Enter value">
+                            <select id="weight-from-unit">
+                                <option value="kilogram">Kilogram (kg)</option>
+                                <option value="gram">Gram (g)</option>
+                                <option value="milligram">Milligram (mg)</option>
+                                <option value="metric-ton">Metric Ton (t)</option>
+                                <option value="pound">Pound (lb)</option>
+                                <option value="ounce">Ounce (oz)</option>
+                                <option value="stone">Stone (st)</option>
+                                <option value="ton-us">Ton (US)</option>
+                                <option value="ton-uk">Ton (UK)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="weight-to-value" readonly>
+                            <select id="weight-to-unit">
+                                <option value="kilogram">Kilogram (kg)</option>
+                                <option value="gram">Gram (g)</option>
+                                <option value="milligram">Milligram (mg)</option>
+                                <option value="metric-ton">Metric Ton (t)</option>
+                                <option value="pound">Pound (lb)</option>
+                                <option value="ounce">Ounce (oz)</option>
+                                <option value="stone">Stone (st)</option>
+                                <option value="ton-us">Ton (US)</option>
+                                <option value="ton-uk">Ton (UK)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="temperature">
+                    <h3>🌡️ Temperature</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="temp-from-value" value="0" placeholder="Enter value">
+                            <select id="temp-from-unit">
+                                <option value="celsius">Celsius (°C)</option>
+                                <option value="fahrenheit">Fahrenheit (°F)</option>
+                                <option value="kelvin">Kelvin (K)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="temp-to-value" readonly>
+                            <select id="temp-to-unit">
+                                <option value="celsius">Celsius (°C)</option>
+                                <option value="fahrenheit">Fahrenheit (°F)</option>
+                                <option value="kelvin">Kelvin (K)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="area">
+                    <h3>📐 Area</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="area-from-value" value="1" placeholder="Enter value">
+                            <select id="area-from-unit">
+                                <option value="square-meter">Square Meter (m²)</option>
+                                <option value="square-kilometer">Square Kilometer (km²)</option>
+                                <option value="square-centimeter">Square Centimeter (cm²)</option>
+                                <option value="square-millimeter">Square Millimeter (mm²)</option>
+                                <option value="hectare">Hectare (ha)</option>
+                                <option value="acre">Acre (ac)</option>
+                                <option value="square-mile">Square Mile (mi²)</option>
+                                <option value="square-yard">Square Yard (yd²)</option>
+                                <option value="square-foot">Square Foot (ft²)</option>
+                                <option value="square-inch">Square Inch (in²)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="area-to-value" readonly>
+                            <select id="area-to-unit">
+                                <option value="square-meter">Square Meter (m²)</option>
+                                <option value="square-kilometer">Square Kilometer (km²)</option>
+                                <option value="square-centimeter">Square Centimeter (cm²)</option>
+                                <option value="square-millimeter">Square Millimeter (mm²)</option>
+                                <option value="hectare">Hectare (ha)</option>
+                                <option value="acre">Acre (ac)</option>
+                                <option value="square-mile">Square Mile (mi²)</option>
+                                <option value="square-yard">Square Yard (yd²)</option>
+                                <option value="square-foot">Square Foot (ft²)</option>
+                                <option value="square-inch">Square Inch (in²)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="volume">
+                    <h3>📦 Volume</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="volume-from-value" value="1" placeholder="Enter value">
+                            <select id="volume-from-unit">
+                                <option value="cubic-meter">Cubic Meter (m³)</option>
+                                <option value="cubic-kilometer">Cubic Kilometer (km³)</option>
+                                <option value="cubic-centimeter">Cubic Centimeter (cm³)</option>
+                                <option value="cubic-millimeter">Cubic Millimeter (mm³)</option>
+                                <option value="liter">Liter (L)</option>
+                                <option value="milliliter">Milliliter (mL)</option>
+                                <option value="gallon-us">Gallon (US)</option>
+                                <option value="gallon-uk">Gallon (UK)</option>
+                                <option value="quart-us">Quart (US)</option>
+                                <option value="pint-us">Pint (US)</option>
+                                <option value="cup">Cup</option>
+                                <option value="fluid-ounce-us">Fluid Ounce (US)</option>
+                                <option value="tablespoon">Tablespoon</option>
+                                <option value="teaspoon">Teaspoon</option>
+                                <option value="cubic-foot">Cubic Foot (ft³)</option>
+                                <option value="cubic-inch">Cubic Inch (in³)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="volume-to-value" readonly>
+                            <select id="volume-to-unit">
+                                <option value="cubic-meter">Cubic Meter (m³)</option>
+                                <option value="cubic-kilometer">Cubic Kilometer (km³)</option>
+                                <option value="cubic-centimeter">Cubic Centimeter (cm³)</option>
+                                <option value="cubic-millimeter">Cubic Millimeter (mm³)</option>
+                                <option value="liter">Liter (L)</option>
+                                <option value="milliliter">Milliliter (mL)</option>
+                                <option value="gallon-us">Gallon (US)</option>
+                                <option value="gallon-uk">Gallon (UK)</option>
+                                <option value="quart-us">Quart (US)</option>
+                                <option value="pint-us">Pint (US)</option>
+                                <option value="cup">Cup</option>
+                                <option value="fluid-ounce-us">Fluid Ounce (US)</option>
+                                <option value="tablespoon">Tablespoon</option>
+                                <option value="teaspoon">Teaspoon</option>
+                                <option value="cubic-foot">Cubic Foot (ft³)</option>
+                                <option value="cubic-inch">Cubic Inch (in³)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="speed">
+                    <h3>🚀 Speed/Velocity</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="speed-from-value" value="1" placeholder="Enter value">
+                            <select id="speed-from-unit">
+                                <option value="meter-second">Meter/Second (m/s)</option>
+                                <option value="kilometer-hour">Kilometer/Hour (km/h)</option>
+                                <option value="mile-hour">Mile/Hour (mph)</option>
+                                <option value="knot">Knot (kn)</option>
+                                <option value="foot-second">Foot/Second (ft/s)</option>
+                                <option value="mach">Mach</option>
+                                <option value="speed-of-light">Speed of Light</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="speed-to-value" readonly>
+                            <select id="speed-to-unit">
+                                <option value="meter-second">Meter/Second (m/s)</option>
+                                <option value="kilometer-hour">Kilometer/Hour (km/h)</option>
+                                <option value="mile-hour">Mile/Hour (mph)</option>
+                                <option value="knot">Knot (kn)</option>
+                                <option value="foot-second">Foot/Second (ft/s)</option>
+                                <option value="mach">Mach</option>
+                                <option value="speed-of-light">Speed of Light</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="time">
+                    <h3>⏱️ Time</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="time-from-value" value="1" placeholder="Enter value">
+                            <select id="time-from-unit">
+                                <option value="second">Second (s)</option>
+                                <option value="millisecond">Millisecond (ms)</option>
+                                <option value="microsecond">Microsecond (μs)</option>
+                                <option value="nanosecond">Nanosecond (ns)</option>
+                                <option value="minute">Minute (min)</option>
+                                <option value="hour">Hour (h)</option>
+                                <option value="day">Day (d)</option>
+                                <option value="week">Week</option>
+                                <option value="month">Month</option>
+                                <option value="year">Year (y)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="time-to-value" readonly>
+                            <select id="time-to-unit">
+                                <option value="second">Second (s)</option>
+                                <option value="millisecond">Millisecond (ms)</option>
+                                <option value="microsecond">Microsecond (μs)</option>
+                                <option value="nanosecond">Nanosecond (ns)</option>
+                                <option value="minute">Minute (min)</option>
+                                <option value="hour">Hour (h)</option>
+                                <option value="day">Day (d)</option>
+                                <option value="week">Week</option>
+                                <option value="month">Month</option>
+                                <option value="year">Year (y)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="digital">
+                    <h3>💾 Digital Storage</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="digital-from-value" value="1" placeholder="Enter value">
+                            <select id="digital-from-unit">
+                                <option value="bit">Bit (b)</option>
+                                <option value="byte">Byte (B)</option>
+                                <option value="kilobyte">Kilobyte (KB)</option>
+                                <option value="megabyte">Megabyte (MB)</option>
+                                <option value="gigabyte">Gigabyte (GB)</option>
+                                <option value="terabyte">Terabyte (TB)</option>
+                                <option value="petabyte">Petabyte (PB)</option>
+                                <option value="kibibyte">Kibibyte (KiB)</option>
+                                <option value="mebibyte">Mebibyte (MiB)</option>
+                                <option value="gibibyte">Gibibyte (GiB)</option>
+                                <option value="tebibyte">Tebibyte (TiB)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="digital-to-value" readonly>
+                            <select id="digital-to-unit">
+                                <option value="bit">Bit (b)</option>
+                                <option value="byte">Byte (B)</option>
+                                <option value="kilobyte">Kilobyte (KB)</option>
+                                <option value="megabyte">Megabyte (MB)</option>
+                                <option value="gigabyte">Gigabyte (GB)</option>
+                                <option value="terabyte">Terabyte (TB)</option>
+                                <option value="petabyte">Petabyte (PB)</option>
+                                <option value="kibibyte">Kibibyte (KiB)</option>
+                                <option value="mebibyte">Mebibyte (MiB)</option>
+                                <option value="gibibyte">Gibibyte (GiB)</option>
+                                <option value="tebibyte">Tebibyte (TiB)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Converters Section -->
+        <section id="engineering" class="converter-section">
+            <h2>Engineering Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="force">
+                    <h3>💪 Force</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="force-from-value" value="1" placeholder="Enter value">
+                            <select id="force-from-unit">
+                                <option value="newton">Newton (N)</option>
+                                <option value="kilonewton">Kilonewton (kN)</option>
+                                <option value="dyne">Dyne (dyn)</option>
+                                <option value="pound-force">Pound-Force (lbf)</option>
+                                <option value="poundal">Poundal (pdl)</option>
+                                <option value="kilogram-force">Kilogram-Force (kgf)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="force-to-value" readonly>
+                            <select id="force-to-unit">
+                                <option value="newton">Newton (N)</option>
+                                <option value="kilonewton">Kilonewton (kN)</option>
+                                <option value="dyne">Dyne (dyn)</option>
+                                <option value="pound-force">Pound-Force (lbf)</option>
+                                <option value="poundal">Poundal (pdl)</option>
+                                <option value="kilogram-force">Kilogram-Force (kgf)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="pressure">
+                    <h3>🔽 Pressure</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="pressure-from-value" value="1" placeholder="Enter value">
+                            <select id="pressure-from-unit">
+                                <option value="pascal">Pascal (Pa)</option>
+                                <option value="kilopascal">Kilopascal (kPa)</option>
+                                <option value="bar">Bar</option>
+                                <option value="psi">PSI (lb/in²)</option>
+                                <option value="atmosphere">Atmosphere (atm)</option>
+                                <option value="torr">Torr</option>
+                                <option value="mmhg">mmHg</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="pressure-to-value" readonly>
+                            <select id="pressure-to-unit">
+                                <option value="pascal">Pascal (Pa)</option>
+                                <option value="kilopascal">Kilopascal (kPa)</option>
+                                <option value="bar">Bar</option>
+                                <option value="psi">PSI (lb/in²)</option>
+                                <option value="atmosphere">Atmosphere (atm)</option>
+                                <option value="torr">Torr</option>
+                                <option value="mmhg">mmHg</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="energy">
+                    <h3>⚡ Energy</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="energy-from-value" value="1" placeholder="Enter value">
+                            <select id="energy-from-unit">
+                                <option value="joule">Joule (J)</option>
+                                <option value="kilojoule">Kilojoule (kJ)</option>
+                                <option value="calorie">Calorie (cal)</option>
+                                <option value="kilocalorie">Kilocalorie (kcal)</option>
+                                <option value="watt-hour">Watt-Hour (Wh)</option>
+                                <option value="kilowatt-hour">Kilowatt-Hour (kWh)</option>
+                                <option value="electronvolt">Electronvolt (eV)</option>
+                                <option value="btu">BTU</option>
+                                <option value="foot-pound">Foot-Pound (ft·lb)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="energy-to-value" readonly>
+                            <select id="energy-to-unit">
+                                <option value="joule">Joule (J)</option>
+                                <option value="kilojoule">Kilojoule (kJ)</option>
+                                <option value="calorie">Calorie (cal)</option>
+                                <option value="kilocalorie">Kilocalorie (kcal)</option>
+                                <option value="watt-hour">Watt-Hour (Wh)</option>
+                                <option value="kilowatt-hour">Kilowatt-Hour (kWh)</option>
+                                <option value="electronvolt">Electronvolt (eV)</option>
+                                <option value="btu">BTU</option>
+                                <option value="foot-pound">Foot-Pound (ft·lb)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="power">
+                    <h3>💡 Power</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="power-from-value" value="1" placeholder="Enter value">
+                            <select id="power-from-unit">
+                                <option value="watt">Watt (W)</option>
+                                <option value="kilowatt">Kilowatt (kW)</option>
+                                <option value="megawatt">Megawatt (MW)</option>
+                                <option value="horsepower">Horsepower (hp)</option>
+                                <option value="horsepower-metric">Horsepower (metric)</option>
+                                <option value="btu-hour">BTU/Hour</option>
+                                <option value="calorie-second">Calorie/Second</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="power-to-value" readonly>
+                            <select id="power-to-unit">
+                                <option value="watt">Watt (W)</option>
+                                <option value="kilowatt">Kilowatt (kW)</option>
+                                <option value="megawatt">Megawatt (MW)</option>
+                                <option value="horsepower">Horsepower (hp)</option>
+                                <option value="horsepower-metric">Horsepower (metric)</option>
+                                <option value="btu-hour">BTU/Hour</option>
+                                <option value="calorie-second">Calorie/Second</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Heat Section -->
+        <section id="heat" class="converter-section">
+            <h2>Heat Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="fuel-efficiency">
+                    <h3>⛽ Fuel Efficiency</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="fuel-from-value" value="1" placeholder="Enter value">
+                            <select id="fuel-from-unit">
+                                <option value="mpg-us">Mile/Gallon (US)</option>
+                                <option value="mpg-uk">Mile/Gallon (UK)</option>
+                                <option value="km-liter">Kilometer/Liter</option>
+                                <option value="liter-100km">Liter/100km</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="fuel-to-value" readonly>
+                            <select id="fuel-to-unit">
+                                <option value="mpg-us">Mile/Gallon (US)</option>
+                                <option value="mpg-uk">Mile/Gallon (UK)</option>
+                                <option value="km-liter">Kilometer/Liter</option>
+                                <option value="liter-100km">Liter/100km</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hydraulics Section -->
+        <section id="hydraulics" class="converter-section">
+            <h2>Hydraulics Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="flow-rate">
+                    <h3>💧 Flow Rate</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="flow-from-value" value="1" placeholder="Enter value">
+                            <select id="flow-from-unit">
+                                <option value="cubic-meter-second">Cubic Meter/Second (m³/s)</option>
+                                <option value="cubic-meter-hour">Cubic Meter/Hour (m³/h)</option>
+                                <option value="liter-second">Liter/Second (L/s)</option>
+                                <option value="liter-minute">Liter/Minute (L/min)</option>
+                                <option value="gallon-minute-us">Gallon/Minute (US)</option>
+                                <option value="gallon-hour-us">Gallon/Hour (US)</option>
+                                <option value="cubic-foot-second">Cubic Foot/Second (ft³/s)</option>
+                                <option value="cubic-foot-minute">Cubic Foot/Minute (ft³/min)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="flow-to-value" readonly>
+                            <select id="flow-to-unit">
+                                <option value="cubic-meter-second">Cubic Meter/Second (m³/s)</option>
+                                <option value="cubic-meter-hour">Cubic Meter/Hour (m³/h)</option>
+                                <option value="liter-second">Liter/Second (L/s)</option>
+                                <option value="liter-minute">Liter/Minute (L/min)</option>
+                                <option value="gallon-minute-us">Gallon/Minute (US)</option>
+                                <option value="gallon-hour-us">Gallon/Hour (US)</option>
+                                <option value="cubic-foot-second">Cubic Foot/Second (ft³/s)</option>
+                                <option value="cubic-foot-minute">Cubic Foot/Minute (ft³/min)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Light Section -->
+        <section id="light" class="converter-section">
+            <h2>Light Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="luminance">
+                    <h3>💡 Luminance</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="luminance-from-value" value="1" placeholder="Enter value">
+                            <select id="luminance-from-unit">
+                                <option value="candela-square-meter">Candela/m² (cd/m²)</option>
+                                <option value="nit">Nit</option>
+                                <option value="stilb">Stilb (sb)</option>
+                                <option value="lambert">Lambert (L)</option>
+                                <option value="foot-lambert">Foot-Lambert (fL)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="luminance-to-value" readonly>
+                            <select id="luminance-to-unit">
+                                <option value="candela-square-meter">Candela/m² (cd/m²)</option>
+                                <option value="nit">Nit</option>
+                                <option value="stilb">Stilb (sb)</option>
+                                <option value="lambert">Lambert (L)</option>
+                                <option value="foot-lambert">Foot-Lambert (fL)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="illumination">
+                    <h3>☀️ Illumination</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="illumination-from-value" value="1" placeholder="Enter value">
+                            <select id="illumination-from-unit">
+                                <option value="lux">Lux (lx)</option>
+                                <option value="phot">Phot (ph)</option>
+                                <option value="foot-candle">Foot-Candle (fc)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="illumination-to-value" readonly>
+                            <select id="illumination-to-unit">
+                                <option value="lux">Lux (lx)</option>
+                                <option value="phot">Phot (ph)</option>
+                                <option value="foot-candle">Foot-Candle (fc)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Electricity Section -->
+        <section id="electricity" class="converter-section">
+            <h2>Electricity Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="voltage">
+                    <h3>🔌 Voltage</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="voltage-from-value" value="1" placeholder="Enter value">
+                            <select id="voltage-from-unit">
+                                <option value="volt">Volt (V)</option>
+                                <option value="millivolt">Millivolt (mV)</option>
+                                <option value="kilovolt">Kilovolt (kV)</option>
+                                <option value="microvolt">Microvolt (μV)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="voltage-to-value" readonly>
+                            <select id="voltage-to-unit">
+                                <option value="volt">Volt (V)</option>
+                                <option value="millivolt">Millivolt (mV)</option>
+                                <option value="kilovolt">Kilovolt (kV)</option>
+                                <option value="microvolt">Microvolt (μV)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="current">
+                    <h3>⚡ Current</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="current-from-value" value="1" placeholder="Enter value">
+                            <select id="current-from-unit">
+                                <option value="ampere">Ampere (A)</option>
+                                <option value="milliampere">Milliampere (mA)</option>
+                                <option value="microampere">Microampere (μA)</option>
+                                <option value="kiloampere">Kiloampere (kA)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="current-to-value" readonly>
+                            <select id="current-to-unit">
+                                <option value="ampere">Ampere (A)</option>
+                                <option value="milliampere">Milliampere (mA)</option>
+                                <option value="microampere">Microampere (μA)</option>
+                                <option value="kiloampere">Kiloampere (kA)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="resistance">
+                    <h3>🔺 Resistance</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="resistance-from-value" value="1" placeholder="Enter value">
+                            <select id="resistance-from-unit">
+                                <option value="ohm">Ohm (Ω)</option>
+                                <option value="kiloohm">Kiloohm (kΩ)</option>
+                                <option value="megaohm">Megaohm (MΩ)</option>
+                                <option value="milliohm">Milliohm (mΩ)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="resistance-to-value" readonly>
+                            <select id="resistance-to-unit">
+                                <option value="ohm">Ohm (Ω)</option>
+                                <option value="kiloohm">Kiloohm (kΩ)</option>
+                                <option value="megaohm">Megaohm (MΩ)</option>
+                                <option value="milliohm">Milliohm (mΩ)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="capacitance">
+                    <h3>🔋 Capacitance</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="capacitance-from-value" value="1" placeholder="Enter value">
+                            <select id="capacitance-from-unit">
+                                <option value="farad">Farad (F)</option>
+                                <option value="millifarad">Millifarad (mF)</option>
+                                <option value="microfarad">Microfarad (μF)</option>
+                                <option value="nanofarad">Nanofarad (nF)</option>
+                                <option value="picofarad">Picofarad (pF)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="capacitance-to-value" readonly>
+                            <select id="capacitance-to-unit">
+                                <option value="farad">Farad (F)</option>
+                                <option value="millifarad">Millifarad (mF)</option>
+                                <option value="microfarad">Microfarad (μF)</option>
+                                <option value="nanofarad">Nanofarad (nF)</option>
+                                <option value="picofarad">Picofarad (pF)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="inductance">
+                    <h3>🌀 Inductance</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="inductance-from-value" value="1" placeholder="Enter value">
+                            <select id="inductance-from-unit">
+                                <option value="henry">Henry (H)</option>
+                                <option value="millihenry">Millihenry (mH)</option>
+                                <option value="microhenry">Microhenry (μH)</option>
+                                <option value="nanohenry">Nanohenry (nH)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="inductance-to-value" readonly>
+                            <select id="inductance-to-unit">
+                                <option value="henry">Henry (H)</option>
+                                <option value="millihenry">Millihenry (mH)</option>
+                                <option value="microhenry">Microhenry (μH)</option>
+                                <option value="nanohenry">Nanohenry (nH)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="frequency">
+                    <h3>📊 Frequency</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="frequency-from-value" value="1" placeholder="Enter value">
+                            <select id="frequency-from-unit">
+                                <option value="hertz">Hertz (Hz)</option>
+                                <option value="kilohertz">Kilohertz (kHz)</option>
+                                <option value="megahertz">Megahertz (MHz)</option>
+                                <option value="gigahertz">Gigahertz (GHz)</option>
+                                <option value="rpm">RPM</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="frequency-to-value" readonly>
+                            <select id="frequency-to-unit">
+                                <option value="hertz">Hertz (Hz)</option>
+                                <option value="kilohertz">Kilohertz (kHz)</option>
+                                <option value="megahertz">Megahertz (MHz)</option>
+                                <option value="gigahertz">Gigahertz (GHz)</option>
+                                <option value="rpm">RPM</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Magnetism Section -->
+        <section id="magnetism" class="converter-section">
+            <h2>Magnetism Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="magnetic-flux">
+                    <h3>🧲 Magnetic Flux</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="flux-from-value" value="1" placeholder="Enter value">
+                            <select id="flux-from-unit">
+                                <option value="weber">Weber (Wb)</option>
+                                <option value="milliweber">Milliweber (mWb)</option>
+                                <option value="microweber">Microweber (μWb)</option>
+                                <option value="maxwell">Maxwell (Mx)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="flux-to-value" readonly>
+                            <select id="flux-to-unit">
+                                <option value="weber">Weber (Wb)</option>
+                                <option value="milliweber">Milliweber (mWb)</option>
+                                <option value="microweber">Microweber (μWb)</option>
+                                <option value="maxwell">Maxwell (Mx)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="magnetic-field">
+                    <h3>🧭 Magnetic Field</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="field-from-value" value="1" placeholder="Enter value">
+                            <select id="field-from-unit">
+                                <option value="tesla">Tesla (T)</option>
+                                <option value="millitesla">Millitesla (mT)</option>
+                                <option value="gauss">Gauss (G)</option>
+                                <option value="gamma">Gamma (γ)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="field-to-value" readonly>
+                            <select id="field-to-unit">
+                                <option value="tesla">Tesla (T)</option>
+                                <option value="millitesla">Millitesla (mT)</option>
+                                <option value="gauss">Gauss (G)</option>
+                                <option value="gamma">Gamma (γ)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fluids Section -->
+        <section id="fluids" class="converter-section">
+            <h2>Fluids Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="density">
+                    <h3>📊 Density</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="density-from-value" value="1" placeholder="Enter value">
+                            <select id="density-from-unit">
+                                <option value="kg-cubic-meter">Kilogram/m³ (kg/m³)</option>
+                                <option value="g-cubic-centimeter">Gram/cm³ (g/cm³)</option>
+                                <option value="g-cubic-millimeter">Gram/mm³ (g/mm³)</option>
+                                <option value="lb-cubic-foot">Pound/ft³ (lb/ft³)</option>
+                                <option value="lb-cubic-inch">Pound/in³ (lb/in³)</option>
+                                <option value="lb-gallon-us">Pound/Gallon (US)</option>
+                                <option value="lb-gallon-uk">Pound/Gallon (UK)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="density-to-value" readonly>
+                            <select id="density-to-unit">
+                                <option value="kg-cubic-meter">Kilogram/m³ (kg/m³)</option>
+                                <option value="g-cubic-centimeter">Gram/cm³ (g/cm³)</option>
+                                <option value="g-cubic-millimeter">Gram/mm³ (g/mm³)</option>
+                                <option value="lb-cubic-foot">Pound/ft³ (lb/ft³)</option>
+                                <option value="lb-cubic-inch">Pound/in³ (lb/in³)</option>
+                                <option value="lb-gallon-us">Pound/Gallon (US)</option>
+                                <option value="lb-gallon-uk">Pound/Gallon (UK)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="viscosity-dynamic">
+                    <h3>💧 Dynamic Viscosity</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="viscosity-d-from-value" value="1" placeholder="Enter value">
+                            <select id="viscosity-d-from-unit">
+                                <option value="pascal-second">Pascal-Second (Pa·s)</option>
+                                <option value="poise">Poise (P)</option>
+                                <option value="centipoise">Centipoise (cP)</option>
+                                <option value="reyn">Reyn</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="viscosity-d-to-value" readonly>
+                            <select id="viscosity-d-to-unit">
+                                <option value="pascal-second">Pascal-Second (Pa·s)</option>
+                                <option value="poise">Poise (P)</option>
+                                <option value="centipoise">Centipoise (cP)</option>
+                                <option value="reyn">Reyn</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="viscosity-kinematic">
+                    <h3>🌊 Kinematic Viscosity</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="viscosity-k-from-value" value="1" placeholder="Enter value">
+                            <select id="viscosity-k-from-unit">
+                                <option value="square-meter-second">Square Meter/Second (m²/s)</option>
+                                <option value="square-centimeter-second">Square Centimeter/Second (cm²/s)</option>
+                                <option value="stokes">Stokes (St)</option>
+                                <option value="square-foot-second">Square Foot/Second (ft²/s)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="viscosity-k-to-value" readonly>
+                            <select id="viscosity-k-to-unit">
+                                <option value="square-meter-second">Square Meter/Second (m²/s)</option>
+                                <option value="square-centimeter-second">Square Centimeter/Second (cm²/s)</option>
+                                <option value="stokes">Stokes (St)</option>
+                                <option value="square-foot-second">Square Foot/Second (ft²/s)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Radiation Section -->
+        <section id="radiation" class="converter-section">
+            <h2>Radiation Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="radiation-absorbed">
+                    <h3>☢️ Absorbed Dose</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="radiation-abs-from-value" value="1" placeholder="Enter value">
+                            <select id="radiation-abs-from-unit">
+                                <option value="gray">Gray (Gy)</option>
+                                <option value="milligray">Milligray (mGy)</option>
+                                <option value="rad">Rad</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="radiation-abs-to-value" readonly>
+                            <select id="radiation-abs-to-unit">
+                                <option value="gray">Gray (Gy)</option>
+                                <option value="milligray">Milligray (mGy)</option>
+                                <option value="rad">Rad</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="radiation-exposure">
+                    <h3>📡 Exposure</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="radiation-exp-from-value" value="1" placeholder="Enter value">
+                            <select id="radiation-exp-from-unit">
+                                <option value="coulomb-kg">Coulomb/kg (C/kg)</option>
+                                <option value="roentgen">Roentgen (R)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="radiation-exp-to-value" readonly>
+                            <select id="radiation-exp-to-unit">
+                                <option value="coulomb-kg">Coulomb/kg (C/kg)</option>
+                                <option value="roentgen">Roentgen (R)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Section -->
+        <section id="other" class="converter-section">
+            <h2>Other Converters</h2>
+            <div class="converter-grid">
+                <div class="converter-card" data-type="angle">
+                    <h3>📐 Angle</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="angle-from-value" value="1" placeholder="Enter value">
+                            <select id="angle-from-unit">
+                                <option value="degree">Degree (°)</option>
+                                <option value="radian">Radian (rad)</option>
+                                <option value="gradian">Gradian (gon)</option>
+                                <option value="minute">Minute (')</option>
+                                <option value="second">Second (")</option>
+                                <option value="turn">Turn</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="angle-to-value" readonly>
+                            <select id="angle-to-unit">
+                                <option value="degree">Degree (°)</option>
+                                <option value="radian">Radian (rad)</option>
+                                <option value="gradian">Gradian (gon)</option>
+                                <option value="minute">Minute (')</option>
+                                <option value="second">Second (")</option>
+                                <option value="turn">Turn</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="data-transfer">
+                    <h3>📶 Data Transfer</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="data-transfer-from-value" value="1" placeholder="Enter value">
+                            <select id="data-transfer-from-unit">
+                                <option value="bit-second">Bit/Second (bps)</option>
+                                <option value="kilobit-second">Kilobit/Second (kbps)</option>
+                                <option value="megabit-second">Megabit/Second (Mbps)</option>
+                                <option value="gigabit-second">Gigabit/Second (Gbps)</option>
+                                <option value="byte-second">Byte/Second (B/s)</option>
+                                <option value="kilobyte-second">Kilobyte/Second (KB/s)</option>
+                                <option value="megabyte-second">Megabyte/Second (MB/s)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="data-transfer-to-value" readonly>
+                            <select id="data-transfer-to-unit">
+                                <option value="bit-second">Bit/Second (bps)</option>
+                                <option value="kilobit-second">Kilobit/Second (kbps)</option>
+                                <option value="megabit-second">Megabit/Second (Mbps)</option>
+                                <option value="gigabit-second">Gigabit/Second (Gbps)</option>
+                                <option value="byte-second">Byte/Second (B/s)</option>
+                                <option value="kilobyte-second">Kilobyte/Second (KB/s)</option>
+                                <option value="megabyte-second">Megabyte/Second (MB/s)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="converter-card" data-type="typography">
+                    <h3>📝 Typography</h3>
+                    <div class="converter-inputs">
+                        <div class="input-group">
+                            <input type="number" id="typo-from-value" value="1" placeholder="Enter value">
+                            <select id="typo-from-unit">
+                                <option value="point">Point (pt)</option>
+                                <option value="pica">Pica (pc)</option>
+                                <option value="inch">Inch (in)</option>
+                                <option value="millimeter">Millimeter (mm)</option>
+                                <option value="pixel">Pixel (px)</option>
+                            </select>
+                        </div>
+                        <div class="equals">=</div>
+                        <div class="input-group">
+                            <input type="text" id="typo-to-value" readonly>
+                            <select id="typo-to-unit">
+                                <option value="point">Point (pt)</option>
+                                <option value="pica">Pica (pc)</option>
+                                <option value="inch">Inch (in)</option>
+                                <option value="millimeter">Millimeter (mm)</option>
+                                <option value="pixel">Pixel (px)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Unit Converters. All rights reserved.</p>
+            <p>Free online unit conversion tool for all your conversion needs.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
